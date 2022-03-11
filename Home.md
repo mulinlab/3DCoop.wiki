@@ -3,7 +3,7 @@ Welcome to the 3DCoop wiki! There are several pages here. You can read them by g
 * Know what is the 3DCoop
 1. [[Introduction of 3DCoop pipeline | Introduction]]
 
-* Prepare to the 3DCoop pipeline
+* Prepare to use the 3DCoop pipeline
 1. [[Install and set up the 3DCoop pipeline | Install the 3DCoop pipeline]]
 2. [[Read me first before you begin | Before you begin]]
 
