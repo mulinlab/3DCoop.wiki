@@ -16,4 +16,5 @@ Welcome to the 3DCoop wiki! There are several pages here. You can read them by g
 * Make it easier to use 3DCoop pipeline
 1. [[Use TR motifs from public databases (JASPAR, CIS-BP, HOCOMOCO) for 3DCoop pipeline | Get TR motifs from databases]]
 2. [[Process expression data: convert RPKM/FPKM to TPM and filter by TPM | Convert and filter expression]]
-3. [[Several other useful scripts | Miscellaneous scripts]]
+3. [[Run PIQ in batch mode for hundreds of motifs | Run PIQ in batch mode]]
+4. [[Several other useful scripts | Miscellaneous scripts]]
