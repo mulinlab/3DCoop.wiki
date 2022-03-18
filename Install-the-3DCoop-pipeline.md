@@ -4,8 +4,8 @@ Then, you can install 3DCoop:
 
 ```bash
 cd ~
-git clone https://github.com/mulinlab/3Dcoop
-cd 3Dcoop
+git clone https://github.com/mulinlab/3DCoop
+cd 3DCoop
 bash conda.sh
 ```
 
@@ -13,12 +13,16 @@ A conda environment named `3DCoop` has been created. To use 3DCoop pipeline, thi
 
 ```shell
 conda activate 3DCoop
+# or
+source activate 3DCoop
 ```
 
 The corresponding deactivate command is:
 
 ```shell
 conda deactivate 3DCoop
+# or
+source deactivate 3DCoop
 ```
 
 If you encounter problems during conda installation or 3DCoop environment setting up, please refer to the [FAQ for conda](./conda_FAQ.md).
