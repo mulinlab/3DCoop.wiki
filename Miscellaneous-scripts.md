@@ -1,6 +1,6 @@
 ### `bedpe2bed.pl`
 
-This script can break chromatin loops into genomic intervals as described previously, that is, transform the `BEDPE` format to unique `BED` format. It can be used by:
+This script can break chromatin loops into genomic intervals, that is, transform the `BEDPE` format to unique `BED` format. It can be used by:
 
 ```shell
 # perl bedpe2bed.pl <DIR (containing one or more BEDPE files)>
