@@ -15,4 +15,4 @@ perl DIR_TO_BIN/05_clusterone.pl FILE_OF_CFG
 perl DIR_TO_BIN/06_network.pl FILE_OF_CFG
 ```
 
-Here, the `DIR_TO_BIN` is the path to the `bin` directory of the pipeline. The `FILE_OF_CFG` is the path to the configuration file, such as `3DCoop_test.cfg`.
+Here, the `DIR_TO_BIN` is the path to the `bin` folder of the pipeline. The `FILE_OF_CFG` is the path to the configuration file, such as `3DCoop_test.cfg`.
